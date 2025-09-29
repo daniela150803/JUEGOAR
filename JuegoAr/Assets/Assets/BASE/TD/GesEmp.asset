@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c125417b2c4cb41bc3e74f2c985d63, type: 3}
+  m_Name: GesEmp
+  m_EditorClassIdentifier: 
+  displayName: 
+  kind: 0
+  area: 0
+  basePoints: 20
+  abilityPoints: 0
+  abilityAffectsAreas: 
+  bonusProjects: 0200000004000000
+  malusProjects: 
+  visualPrefab: {fileID: 2639682262376592911, guid: 934e9456c5e2f644e8d6b060b01471d3, type: 3}
+  visualLocalPosition: {x: 0, y: 0, z: 0}
+  visualLocalEuler: {x: 0, y: 0, z: 0}
+  visualLocalScale: {x: 0.1, y: 0.1, z: 0.1}

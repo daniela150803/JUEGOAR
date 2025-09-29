@@ -44,10 +44,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 554e9e70b1a35be499d13d447a40e6e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rows: 3
-  cols: 4
-  slotMargin: 0.01
-  drawQuads: 1
-  slotMaterial: {fileID: 2100000, guid: 567e1279b02993845a0a1a9c283e7b62, type: 2}
+  rows: 1
+  cols: 6
+  slotGap: 0.01
+  slotColliderHeight: 0.003
+  slotTag: Slot
+  slotLayerName: Slot
+  keepCardAspect: 1
+  cardAspect: 0.6666667
+  visualPadding: 0.9
+  allySlotMat: {fileID: 2100000, guid: abdf7bc010cfa714b937db99d1e129bf, type: 2}
+  enemySlotMat: {fileID: 2100000, guid: 567e1279b02993845a0a1a9c283e7b62, type: 2}
   boardSize: {x: 0, y: 0}
   slots: []
